@@ -1,0 +1,252 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600&family=DM+Serif+Display:ital@0;1&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background:
+        radial-gradient(circle at 10% 10%, #ead7eb, transparent 35%),
+        radial-gradient(circle at 90% 80%, #e7d6df, transparent 35%),
+        #f6edf0;
+
+    color: #55445b;
+    font-family: 'Playfair Display', serif;
+    padding: 35px 15px;
+}
+
+.container {
+    max-width: 850px;
+    margin: auto;
+    padding: 50px 45px;
+    background: #fffaf7;
+    border: 1px solid #e5d2df;
+    box-shadow: 0 15px 50px #947b9320;
+    border-radius: 5px;
+}
+
+/* INTRO */
+
+.intro {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.eyebrow {
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: #a17d9c;
+    margin-bottom: 18px;
+}
+
+h1 {
+    font-family: 'Caveat', cursive;
+    font-size: clamp(48px, 8vw, 75px);
+    color: #99749b;
+    font-weight: 500;
+}
+
+.subtitle {
+    font-family: 'Caveat', cursive;
+    font-size: 25px;
+    color: #a88a9f;
+    margin-top: 10px;
+}
+
+.divider {
+    color: #bd9cb8;
+    margin-top: 25px;
+    letter-spacing: 5px;
+}
+
+/* FLOWERS */
+
+.flower-section {
+    text-align: center;
+    margin-bottom: 70px;
+}
+
+.flower-image {
+    width: 100%;
+    max-height: 600px;
+    object-fit: cover;
+    border: 9px solid white;
+    box-shadow: 0 5px 20px #9e829c30;
+}
+
+.flower-caption {
+    font-family: 'Caveat', cursive;
+    font-size: 27px;
+    color: #a27d9c;
+    margin: 18px 0 35px;
+}
+
+.flower-question {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 13px;
+    font-size: 14px;
+}
+
+input {
+    width: 250px;
+    padding: 13px;
+    text-align: center;
+    border: 1px solid #d9bfd6;
+    background: #fff7fb;
+    border-radius: 25px;
+    outline: none;
+    font-family: inherit;
+    color: #705575;
+}
+
+input:focus {
+    border-color: #a77ca5;
+    box-shadow: 0 0 10px #e7c9e3;
+}
+
+/* LYRICS */
+
+.lyrics-section {
+    margin-bottom: 65px;
+}
+
+.lyrics-section h2,
+.letter h2 {
+    font-family: 'DM Serif Display', serif;
+    text-align: center;
+    font-size: clamp(25px, 5vw, 36px);
+    color: #80618d;
+    font-weight: normal;
+    line-height: 1.5;
+}
+
+.section-note {
+    text-align: center;
+    font-family: 'Caveat', cursive;
+    font-size: 22px;
+    color: #ac8ba5;
+    margin: 15px 0 35px;
+}
+
+.lyrics-card {
+    background: #f8eff5;
+    padding: 28px;
+    margin: 25px 0;
+    border-left: 3px solid #b995b6;
+    border-radius: 3px 12px 12px 3px;
+    line-height: 2;
+    font-size: 15px;
+    color: #67556a;
+    transition: 0.3s ease;
+}
+
+.lyrics-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px #8f72931c;
+}
+
+.song-name {
+    font-family: 'Caveat', cursive;
+    font-size: 25px;
+    color: #a078a1;
+    margin-bottom: 12px;
+}
+
+/* LETTER */
+
+.letter {
+    background: #f5eaf0;
+    padding: 40px 30px;
+    text-align: center;
+    border-radius: 12px;
+    margin-bottom: 65px;
+}
+
+.letter h2 {
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+.letter > p:not(.eyebrow) {
+    line-height: 2;
+    font-size: 16px;
+    color: #6e5971;
+}
+
+.letter .forever {
+    font-family: 'Caveat', cursive;
+    font-size: 45px;
+    color: #a1769f;
+    margin-top: 25px;
+}
+
+/* PRESENT */
+
+.present-section {
+    text-align: center;
+}
+
+.present-caption {
+    font-family: 'Caveat', cursive;
+    font-size: 30px;
+    color: #a17a9d;
+    margin: 15px 0 20px;
+}
+
+.present-image {
+    width: 150px;
+    max-width: 100%;
+    border: 7px solid white;
+    box-shadow: 0 5px 20px #947b9330;
+    transition: transform 0.3s ease;
+}
+
+.present-image:hover {
+    transform: rotate(-4deg) scale(1.06);
+}
+
+.ending {
+    font-family: 'Caveat', cursive;
+    font-size: 25px;
+    color: #987797;
+    margin-top: 25px;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    font-size: 11px;
+    color: #ad91a8;
+    letter-spacing: 1px;
+    margin-top: 55px;
+    line-height: 2;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 12px;
+    }
+
+    .container {
+        padding: 30px 18px;
+    }
+
+    .lyrics-card {
+        padding: 20px;
+        font-size: 14px;
+    }
+
+    .letter {
+        padding: 30px 18px;
+    }
+
+}
